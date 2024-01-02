@@ -14,10 +14,16 @@ The notation for the model involves specifying the order for the AR(p), I(d), an
 
 The ARIMA approach is optimal for single-variable time series that exhibit a trend.
 
-ARIMA model, is one of the m_learning algorithms to predict non_linear data here 
 ## How i found the best parameters
-i spend much time to find the most efficient parameters to each argument the model required, with drop the model
-in three "for_loop" to reach to the most suitable set of the parameters for predicting next days. in the case"eurrub" (euro to ruble) it
-worked incredibly awesome! *** IT COULD PREDICT NEXT 5 DAYS PRICES FLUCTUATIONS COMPLETELY!***  in other
-cases it could predict near days with acceptable values and finally in one case it stuck in one price.
+Because of the dificulty of finding good values to the parameters,i spend much time to find the most efficient valuse to each argument the model required
+I drop the model in three "for_loop" to reach to the most suitable set of the parameters for predicting next days.
+the "p" was checked in the first loop. "d" in the next and "q" in the last
 
+## How well can the project predict values?
+
+About different examples of this project, it showed different successes.
+
+About different examples of this project, it showed different successes.
+### Regarding the euro to ruble example, the algorithm showed incredible success; And he was able to predict the price of all the next 5 days exactly in accordance with the reality and draw the ups and downs of the chart completely in accordance with the prices of the following days.
+Regarding the later examples, the algorithm was able to predict the price well for two to three days, or obtain a correct estimate of the amount and direction of the fluctuation movement.
+About one example, the algorithm got stuck in a fixed price.
